@@ -2,7 +2,7 @@
 
 **Software Developer | Full-Stack Developer | Python & Web Developer**
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering graduate passionate about building practical, real-world applications. I specialize in full-stack development with a focus on Python, JavaScript, and modern web technologies.
+Welcome to my GitHub profile! I'm a Electrical And Communication Engineering graduate passionate about building practical, real-world applications. I specialize in full-stack development with a focus on Python, JavaScript, and modern web technologies.
 
 ---
 
